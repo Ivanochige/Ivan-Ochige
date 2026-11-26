@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-E1N0JZBGLR"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    
+    gtag('config', 'G-E1N0JZBGLR');
+    </script>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Enable reveal animations only when JavaScript is available -->
+    <script>document.documentElement.classList.add('js');</script>
+    
+    <!-- Icons (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <link rel="stylesheet" href="Resources/style.css?v=66">
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/Resources/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/Resources/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/Resources/favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="/Resources/site.webmanifest">
+
+    <!-- Basic SEO -->
+    <title>Contact | Ivan Ochige</title>
+    
+    <meta name="description" content="Ivan Ochige, Is a CX Professional & Web Developer from Uganda specializing in HTML, CSS, JavaScript and Python. Explore my portfolio, projects and professional experience.">
+    
+    <meta name="author" content="Ivan Ochige">
+    
+    <meta name="robots" content="index, follow">
+    
+    <link rel="canonical" href="https://ivanochige.com/contact.html">
+    
+    <!-- Open Graph (Facebook, LinkedIn etc.) -->
+    <meta property="og:title" content="Contact | Ivan Ochige">
+    <meta property="og:description" content="Explore the portfolio of Ivan Ochige, a developer specializing in HTML, CSS, JavaScript and Python.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ivanochige.com/">
+    <meta property="og:image" content="https://ivanochige.com/profile.jpg">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact | Ivan Ochige">
+    <meta name="twitter:description" content="Portfolio website of Ivan Ochige showcasing projects, skills and experience.">
+    <meta name="twitter:image" content="https://ivanochige.com/profile.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    
+    <!-- Structured Data for Google -->
+    <script type="application/ld+json">
+    {
+     "@context": "https://schema.org",
+     "@type": "Person",
+     "name": "Ivan Ochige",
+     "url": "https://ivanochige.com",
+     "jobTitle": "Web Developer",
+     "description": "Web developer specializing in HTML, CSS, JavaScript and Python.",
+     "address": {
+       "@type": "PostalAddress",
+       "addressCountry": "Uganda"
+     },
+     "sameAs": [
+       "https://github.com/IvanOchige",
+       "https://www.linkedin.com/in/ivan-edison-ochige-929504375/"
+     ]
+    }
+    </script>
+</head>
+
+<body id="top" class="contact-page">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="/" class="logo">Ivan Ochige<span class="accent">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="ph ph-house" aria-hidden="true"></i><span>Home</span></a></li>
+                <li><a href="about.html"><i class="ph ph-user" aria-hidden="true"></i><span>About</span></a></li>
+                <li><a href="experience.html"><i class="ph ph-briefcase" aria-hidden="true"></i><span>Experience</span></a></li>
+                <li><a href="education.html"><i class="ph ph-graduation-cap" aria-hidden="true"></i><span>Education</span></a></li>
+                <li><a href="skills.html"><i class="ph ph-wrench" aria-hidden="true"></i><span>Skills</span></a></li>
+                <li><a href="projects.html"><i class="ph ph-folder-open" aria-hidden="true"></i><span>Projects</span></a></li>
+                <li><a href="contact.html"><i class="ph ph-envelope" aria-hidden="true"></i><span>Contact</span></a></li>
+                <li class="theme-control"><button id="theme-toggle" aria-label="Toggle Dark Mode"><i class="ph ph-moon"></i></button></li>
+            </ul>
+            <div class="hamburger">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have a question or want to work together? I'd love to hear from you.</p>
+            </div>
+            
+            <div class="contact-wrapper" data-reveal>
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3>Send Me a Message</h3>
+                        
+                        <!-- Success/Error Messages -->
+                        <div id="formMessage" class="form-message" role="status" hidden></div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">
+                                    <i class="ph ph-user"></i>
+                                    Full Name
+                                </label>
+                                <input type="text" id="name" name="name" autocomplete="name" placeholder="Full Name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">
+                                    <i class="ph ph-envelope"></i>
+                                    Email Address
+                                </label>
+                                <input type="email" id="email" name="email" autocomplete="email" placeholder="ivanochige@example.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">
+                                <i class="ph ph-tag"></i>
+                                Subject
+                            </label>
+                            <input type="text" id="subject" name="subject" autocomplete="off" placeholder="How can I help you?" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">
+                                <i class="ph ph-chat-circle-text"></i>
+                                Message
+                            </label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn-submit" id="submitBtn">
+                                <span>Send Message</span>
+                                <i class="ph ph-paper-plane-right"></i>
+                            </button>
+                            <a href="https://wa.me/256784855374?text=Hello%20Ivan%2C%20I%27d%20like%20to%20talk%20about%20a%20project." class="btn btn-outline btn-whatsapp" target="_blank" rel="noopener">
+                                <i class="ph ph-whatsapp-logo" aria-hidden="true"></i> WhatsApp
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ivan Ochige. All rights reserved.</p>
+            <p>Referees available upon request.</p>
+        </div>
+    </footer>
+
+    <a href="#top" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="ph ph-arrow-up" aria-hidden="true"></i>
+    </a>
+
+    <div class="form-toast" id="successToast" role="status" aria-live="polite" hidden>
+        <span class="toast-icon"><i class="ph ph-check-circle" aria-hidden="true"></i></span>
+        <span class="toast-copy">
+            <strong>Message Sent!</strong>
+            <small>Your message has been sent. <br>Ivan Ochige will get back you soon.</small>
+        </span>
+        <button class="toast-close" type="button" aria-label="Close notification">
+            <i class="ph ph-x" aria-hidden="true"></i>
+        </button>
+        <span class="toast-progress" aria-hidden="true"></span>
+    </div>
+
+    <script src="Resources/main.js?v=66"></script>
+</body>
+</html>
