@@ -218,31 +218,6 @@ function animateStats() {
 }
 
 // ============================================
-// Animated skill circles
-// ============================================
-const circles = document.querySelectorAll('.technical-circle')
-
-function animateCircles() {
-    const trigger = window.innerHeight * 0.85
-    circles.forEach(circle => {
-        if (circle.dataset.animated) return
-        if (circle.getBoundingClientRect().top > trigger) return
-
-        const percent = Number(circle.getAttribute('data-percent'))
-        const color = circle.getAttribute('data-color')
-        const progressCircle = circle.querySelector('.technical-progress')
-        const radius = 70
-        const circumference = 2 * Math.PI * radius
-        const offset = circumference - (percent / 100) * circumference
-
-        progressCircle.style.stroke = color
-        progressCircle.style.strokeDasharray = circumference
-        progressCircle.style.strokeDashoffset = offset
-        circle.dataset.animated = 'true'
-    })
-}
-
-// ============================================
 // Single scroll loop for all scroll effects
 // ============================================
 let ticking = false
@@ -251,7 +226,6 @@ function updateOnScroll() {
     updateScrollUI()
     revealOnScroll()
     animateStats()
-    animateCircles()
 }
 
 window.addEventListener('scroll', () => {
