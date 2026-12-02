@@ -25,7 +25,7 @@
     <!-- Icons (Phosphor Icons) -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
 
-    <link rel="stylesheet" href="Resources/style.css?v=66">
+    <link rel="stylesheet" href="Resources/style.css?v=100">
     <!-- Favicon -->
     <link rel="apple-touch-icon" sizes="180x180" href="/Resources/favicon_io/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/Resources/favicon_io/favicon-32x32.png">
@@ -107,20 +107,28 @@
             <div class="page-hero-copy" data-reveal>
                 <span class="page-hero-eyebrow"><i class="ph ph-wrench" aria-hidden="true"></i> Skill Set</span>
                 <h1>People, tools, <span class="accent">and precision</span>.</h1>
-                <p class="page-hero-lead">A practical blend of customer care, sales, financial operations, technical tools, and languages.</p>
+                <p class="page-hero-lead">A practical blend of customer care, finance, Microsoft Office, Google Workspace, automation, and languages.</p>
                 <div class="page-hero-meta">
-                    <span><i class="ph ph-sparkle" aria-hidden="true"></i> 6 Core Areas</span>
+                    <span><i class="ph ph-sparkle" aria-hidden="true"></i> 8 Core Areas</span>
                     <span><i class="ph ph-translate" aria-hidden="true"></i> 5 Languages</span>
                 </div>
             </div>
             <div class="page-hero-visual" data-reveal>
-                <div class="hero-visual-card">
-                    <span class="hero-visual-badge">Core</span>
-                    <span class="hero-visual-icon"><i class="ph ph-users" aria-hidden="true"></i></span>
-                    <span class="hero-visual-label">Strongest area</span>
-                    <strong>Customer Care &amp; Operations</strong>
-                    <span class="hero-visual-foot">Service · Sales · Problem solving</span>
-                    <div class="hero-visual-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="hero-visual-card skills-visual">
+                    <span class="hero-visual-badge">Toolkit</span>
+                    <div class="skills-orbit" aria-hidden="true">
+                        <span class="orbit-ring"></span>
+                        <span class="orbit-core"><i class="ph ph-lightning"></i></span>
+                        <span class="orbit-chip chip-1"><i class="ph ph-users"></i> Care</span>
+                        <span class="orbit-chip chip-2"><i class="ph ph-currency-dollar"></i> Finance</span>
+                        <span class="orbit-chip chip-3"><i class="ph ph-microsoft-excel-logo"></i> Tools</span>
+                        <span class="orbit-chip chip-4"><i class="ph ph-translate"></i> Languages</span>
+                    </div>
+                    <div class="skills-visual-copy">
+                        <span class="hero-visual-label">Capability stack</span>
+                        <strong>Built for people &amp; precision</strong>
+                        <span class="hero-visual-foot">Service · Operations · Insight</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -129,45 +137,71 @@
     <!-- Skills Section -->
     <section id="skills" class="section bg-alt" aria-label="Skills and expertise details">
         <div class="container">
+            <div class="skills-intro" data-reveal>
+                <span class="section-kicker">How I work</span>
+                <h2 class="section-title">Practical skills, applied with care.</h2>
+                <p class="skills-intro-copy">
+                    I bring together customer service, financial operations, and modern productivity tools to keep work accurate, responsive, and easy to follow. These are the areas I rely on every day to support people, teams, and decisions.
+                </p>
+                <div class="skills-intro-meta">
+                    <span><i class="ph ph-sparkle" aria-hidden="true"></i> 8 skill areas</span>
+                    <span><i class="ph ph-users" aria-hidden="true"></i> People-first</span>
+                    <span><i class="ph ph-lightning" aria-hidden="true"></i> Tool-driven</span>
+                </div>
+            </div>
             <div class="skills-grid" data-reveal>
                 <!-- Add each skill image path to data-image="" on .skill-image -->
                 <div class="skill-card">
-                    <div class="skill-image" data-image=""><i class="ph ph-users" aria-hidden="true"></i><span>Skill image</span></div>
+                    <div class="skill-image" data-image="Resources/images/Customer Care Support Executive.jpeg"><i class="ph ph-users" aria-hidden="true"></i><span>Skill image</span></div>
                     <div class="skill-copy">
                         <h3>Customer Care</h3>
                         <p>Conflict resolution, empathy, and relationship building</p>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <div class="skill-image" data-image=""><i class="ph ph-chart-line-up" aria-hidden="true"></i><span>Skill image</span></div>
+                    <div class="skill-image" data-image="Resources/images/Google Workspace.jpeg"><i class="ph ph-grid" aria-hidden="true"></i><span>Skill image</span></div>
                     <div class="skill-copy">
-                        <h3>Sales &amp; Marketing</h3>
-                        <p>Lead generation, cross-selling, and market analysis</p>
+                        <h3>Google Workspace</h3>
+                        <p>Docs, Sheets, Drive, Gmail, and Calendar collaboration</p>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <div class="skill-image" data-image=""><i class="ph ph-microsoft-excel-logo" aria-hidden="true"></i><span>Skill image</span></div>
+                    <div class="skill-image" data-image="Resources/images/Advanced Excel.jpeg"><i class="ph ph-chart-line-up" aria-hidden="true"></i><span>Skill image</span></div>
                     <div class="skill-copy">
-                        <h3>Technical Tools</h3>
-                        <p>Advanced Excel, Google Workspace, Google App Script</p>
+                        <h3>Advanced Excel</h3>
+                        <p>Formulas, pivot tables, dashboards, and data cleanup</p>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <div class="skill-image" data-image=""><i class="ph ph-currency-dollar" aria-hidden="true"></i><span>Skill image</span></div>
+                    <div class="skill-image" data-image="Resources/images/Google Apps Script.png"><i class="ph ph-code" aria-hidden="true"></i><span>Skill image</span></div>
+                    <div class="skill-copy">
+                        <h3>Google Apps Script</h3>
+                        <p>Automation, custom workflows, and Google Sheets scripting</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-image" data-image="Resources/images/Office Setup 365.jpeg"><i class="ph ph-microsoft-excel-logo" aria-hidden="true"></i><span>Skill image</span></div>
+                    <div class="skill-copy">
+                        <h3>Microsoft Office Tools</h3>
+                        <p>Word, Excel, PowerPoint, and Outlook for daily operations</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-image" data-image="Resources/images/Cash Handling Skills.png"><i class="ph ph-currency-dollar" aria-hidden="true"></i><span>Skill image</span></div>
                     <div class="skill-copy">
                         <h3>Financial Operations</h3>
                         <p>Cash handling, reconciliations, and KYC compliance</p>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <div class="skill-image" data-image=""><i class="ph ph-translate" aria-hidden="true"></i><span>Skill image</span></div>
+                    <div class="skill-image" data-image="Resources/images/Languages.png"><i class="ph ph-translate" aria-hidden="true"></i><span>Skill image</span></div>
                     <div class="skill-copy">
                         <h3>Languages</h3>
                         <p>English (Fluent), Luganda, Ateso, Kiswahili</p>
                     </div>
                 </div>
                 <div class="skill-card">
-                    <div class="skill-image" data-image=""><i class="ph ph-briefcase" aria-hidden="true"></i><span>Skill image</span></div>
+                    <div class="skill-image" data-image="Resources/images/Soft Skills.jpeg"><i class="ph ph-briefcase" aria-hidden="true"></i><span>Skill image</span></div>
                     <div class="skill-copy">
                         <h3>Soft Skills</h3>
                         <p>Organization, Multi-tasking, Problem Solving</p>
@@ -177,62 +211,66 @@
 
             <!-- Programming Skills -->
             <div class="technical-section" data-reveal>
-                <h3>Technical Proficiency</h3>
+                <div class="technical-heading">
+                    <div>
+                        <span class="technical-eyebrow"><i class="ph ph-code" aria-hidden="true"></i> Technical Proficiency</span>
+                        <h3>Building with the right tools.</h3>
+                        <p>A practical snapshot of the web technologies I use to turn ideas into clean, reliable experiences.</p>
+                    </div>
+                    <div class="technical-summary" aria-label="Technical proficiency summary">
+                        <span><strong>4</strong> Core tools</span>
+                        <span><strong>100%</strong> Peak level</span>
+                    </div>
+                </div>
 
                 <div class="technical-grid">
-
-                    <!-- HTML -->
-                    <div class="technical-circle" data-percent="100" data-color="#e34c26">
-                        <svg width="160" height="160">
-                            <circle class="technical-bg" cx="80" cy="80" r="70"></circle>
-                            <circle class="technical-progress" cx="80" cy="80" r="70"></circle>
-                        </svg>
-                        <div class="technical-content">
-                            <img src="Resources/icons/html (1).png" alt="HTML">
-                            <div class="technical-percent">100%</div>
-                            <div class="technical-name">HTML</div>
+                    <article class="tech-card" style="--tech-color: #e34c26">
+                        <span class="tech-index">01</span>
+                        <span class="tech-icon"><img src="Resources/icons/html (1).png" alt=""></span>
+                        <div class="tech-info">
+                            <span class="tech-tag">Structure</span>
+                            <h4>HTML</h4>
+                            <div class="tech-meter" aria-hidden="true"><i style="--level: 100%"></i></div>
                         </div>
-                    </div>
+                        <div class="tech-score"><strong>100</strong><span>%</span></div>
+                        <span class="tech-level">Expert</span>
+                    </article>
 
-                    <!-- CSS -->
-                    <div class="technical-circle" data-percent="85" data-color="#264de4">
-                        <svg width="160" height="160">
-                            <circle class="technical-bg" cx="80" cy="80" r="70"></circle>
-                            <circle class="technical-progress" cx="80" cy="80" r="70"></circle>
-                        </svg>
-                        <div class="technical-content">
-                            <img src="Resources/icons/css-3.png" alt="CSS">
-                            <div class="technical-percent">85%</div>
-                            <div class="technical-name">CSS</div>
+                    <article class="tech-card" style="--tech-color: #264de4">
+                        <span class="tech-index">02</span>
+                        <span class="tech-icon"><img src="Resources/icons/css-3.png" alt=""></span>
+                        <div class="tech-info">
+                            <span class="tech-tag">Styling</span>
+                            <h4>CSS</h4>
+                            <div class="tech-meter" aria-hidden="true"><i style="--level: 85%"></i></div>
                         </div>
-                    </div>
+                        <div class="tech-score"><strong>85</strong><span>%</span></div>
+                        <span class="tech-level">Advanced</span>
+                    </article>
 
-                    <!-- JavaScript -->
-                    <div class="technical-circle" data-percent="75" data-color="#f0db4f">
-                        <svg width="160" height="160">
-                            <circle class="technical-bg" cx="80" cy="80" r="70"></circle>
-                            <circle class="technical-progress" cx="80" cy="80" r="70"></circle>
-                        </svg>
-                        <div class="technical-content">
-                            <img src="Resources/icons/js.png" alt="JavaScript">
-                            <div class="technical-percent">75%</div>
-                            <div class="technical-name">JavaScript</div>
+                    <article class="tech-card" style="--tech-color: #f0db4f">
+                        <span class="tech-index">03</span>
+                        <span class="tech-icon"><img src="Resources/icons/js.png" alt=""></span>
+                        <div class="tech-info">
+                            <span class="tech-tag">Interaction</span>
+                            <h4>JavaScript</h4>
+                            <div class="tech-meter" aria-hidden="true"><i style="--level: 75%"></i></div>
                         </div>
-                    </div>
+                        <div class="tech-score"><strong>75</strong><span>%</span></div>
+                        <span class="tech-level">Proficient</span>
+                    </article>
 
-                    <!-- Python -->
-                    <div class="technical-circle" data-percent="45" data-color="#3776AB">
-                        <svg width="160" height="160">
-                            <circle class="technical-bg" cx="80" cy="80" r="70"></circle>
-                            <circle class="technical-progress" cx="80" cy="80" r="70"></circle>
-                        </svg>
-                        <div class="technical-content">
-                            <img src="Resources/icons/python.png" alt="Python">
-                            <div class="technical-percent">45%</div>
-                            <div class="technical-name">Python</div>
+                    <article class="tech-card" style="--tech-color: #3776ab">
+                        <span class="tech-index">04</span>
+                        <span class="tech-icon"><img src="Resources/icons/python.png" alt=""></span>
+                        <div class="tech-info">
+                            <span class="tech-tag">Scripting</span>
+                            <h4>Python</h4>
+                            <div class="tech-meter" aria-hidden="true"><i style="--level: 45%"></i></div>
                         </div>
-                    </div>
-
+                        <div class="tech-score"><strong>45</strong><span>%</span></div>
+                        <span class="tech-level">Working</span>
+                    </article>
                 </div>
             </div>
         </div>
@@ -249,6 +287,6 @@
         <i class="ph ph-arrow-up" aria-hidden="true"></i>
     </a>
 
-    <script src="Resources/main.js?v=66"></script>
+    <script src="Resources/main.js?v=100"></script>
 </body>
 </html>
